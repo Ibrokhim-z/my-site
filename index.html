@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edunation Academy</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7fa;
+            color: #2c3e50;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #3498db;
+            text-align: center;
+            margin: 20px 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 400px;
+            padding-bottom: 20px;
+        }
+        .container a{
+            text-decoration: none;
+        }
+        .button {
+            background-color: #ffffff;
+            border: 2px solid #3498db;
+            border-radius: 15px;
+            padding: 15px 20px;
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            font-size: 1em;
+            color: #2c3e50;
+        }
+        .button:hover {
+            background-color: #3498db;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(52, 152, 219, 0.2);
+        }
+        .icon {
+            width: 25px;
+            height: 25px;
+            background-color: #3498db;
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="title">Edunation Academy</div>
+    <div class="container">
+        <a href="https://forms.gle/dfe6yiGLZ6ZxW2Vb7" target="_blank" class="button"><div class="icon">📝</div> Запись на конкурс ЕНТ-2023</a>
+        <a href="https://forms.gle/PXrmUMydY1wtt3Wz6" target="_blank" class="button"><div class="icon">🌐</div> Запись на курсы английского языка</a>
+        <a href="https://forms.gle/QV7Y5VygAGvRDMe98" target="_blank" class="button"><div class="icon">📚</div> Запись на продленку</a>
+        <a href="https://forms.gle/VrGK9ENvgM5LW6n97" target="_blank" class="button"><div class="icon">💻</div> Запись на курсы IT-программирования</a>
+        <a href="https://forms.gle/hPaX4Deo9RdmhuKaA" target="_blank" class="button"><div class="icon">🔢</div> Запись на курсы математики и русского языка</a>
+        <a href="https://forms.gle/9r3iL4E9Lna6V89K7" target="_blank" class="button"><div class="icon">🧮</div> Запись на курсы ментальной арифметики</a>
+        <a href="https://forms.gle/d2FWyzGg7BRiJutF6" target="_blank" class="button"><div class="icon">🏕️</div> Запись на Летний Лагерь</a>
+        <a href="https://forms.gle/eaJdadCQdDZaQggDA" target="_blank" class="button"><div class="icon">🎒</div> Запись на подготовку к школе</a>
+        <div class="button"><div class="icon">💬</div> Whatsapp</div>
+        <div class="button"><div class="icon">📸</div> Instagram</div>
+    </div>
+    <script>
+        document.querySelectorAll('.button').forEach(button => {
+            button.addEventListener('click', () => {
+                if (!button.href) {
+                    alert('Вы выбрали: ' + button.textContent.trim());
+                }
+            });
+        });
+    </script>
+</body>
+</html>
